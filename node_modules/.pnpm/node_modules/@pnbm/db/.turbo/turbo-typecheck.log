@@ -1,0 +1,4 @@
+$ tsc --noEmit
+src/client.ts(4,22): error TS7016: Could not find a declaration file for module 'pg'. 'C:/Users/rajta/Documents/Marathon/Marathon-Manager-v2/node_modules/.pnpm/pg@8.22.0/node_modules/pg/esm/index.mjs' implicitly has an 'any' type.
+  Try `npm i --save-dev @types/pg` if it exists or add a new declaration (.d.ts) file containing `declare module 'pg';`
+[ELIFECYCLE] Command failed with exit code 2.

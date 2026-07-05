@@ -4,10 +4,19 @@ import {
   varchar,
   text,
   timestamp,
+  pgEnum,
 } from "drizzle-orm/pg-core";
 
-export const events = pgTable("events", {
+export const eventStatusEnum = pgEnum("event_status", [
+  "DRAFT",
+  "PLANNED",
+  "LIVE",
+  "PAUSED",
+  "COMPLETED",
+  "CANCELLED",
+]);
 
+export const events = pgTable("events", {
   id: uuid("id").defaultRandom().primaryKey(),
 
   name: varchar("name", { length: 200 }).notNull(),
@@ -16,11 +25,17 @@ export const events = pgTable("events", {
 
   description: text("description"),
 
-  timezone: varchar("timezone", { length: 50 }).default("Asia/Kolkata"),
+  timezone: varchar("timezone", { length: 50 })
+    .default("Asia/Kolkata")
+    .notNull(),
 
-  status: varchar("status", { length: 30 }).default("DRAFT"),
+  status: eventStatusEnum("status")
+    .default("DRAFT")
+    .notNull(),
 
-  createdAt: timestamp("created_at").defaultNow().notNull(),
+  createdAt: timestamp("created_at")
+    .defaultNow()
+    .notNull(),
 
   updatedAt: timestamp("updated_at")
     .defaultNow()

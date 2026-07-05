@@ -22,6 +22,20 @@
       "when": 1783270894539,
       "tag": "0002_smart_warpath",
       "breakpoints": true
+    },
+    {
+      "idx": 3,
+      "version": "7",
+      "when": 1783271187971,
+      "tag": "0003_nifty_fallen_one",
+      "breakpoints": true
+    },
+    {
+      "idx": 4,
+      "version": "7",
+      "when": 1783277080678,
+      "tag": "0004_known_moondragon",
+      "breakpoints": true
     }
   ]
 }

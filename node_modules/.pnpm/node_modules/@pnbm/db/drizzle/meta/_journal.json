@@ -15,6 +15,13 @@
       "when": 1783270359624,
       "tag": "0001_awesome_squadron_supreme",
       "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "7",
+      "when": 1783270894539,
+      "tag": "0002_smart_warpath",
+      "breakpoints": true
     }
   ]
 }

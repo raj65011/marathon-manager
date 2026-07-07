@@ -1,0 +1,37 @@
+# ===========================
+# Node
+# ===========================
+node_modules/
+**/node_modules/
+
+# PNPM
+.pnpm-store/
+
+# Turbo
+.turbo/
+**/.turbo/
+
+# Build output
+dist/
+build/
+coverage/
+
+# Environment
+.env.local
+.env.*.local
+
+# Logs
+*.log
+npm-debug.log*
+pnpm-debug.log*
+yarn-debug.log*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# VS Code
+.vscode/settings.json
+
+# TypeScript
+*.tsbuildinfo
